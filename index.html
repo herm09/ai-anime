@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" type="text/css" href="style.css" />
+        <meta charset="utf-8" />
+    </head>
+    <body>
+		<main class="container">
+			<h1>Logos d'animes</h1>
+            <div class="start">
+                <button type="button" onclick="init()">Commencer</button>
+            </div>
+
+            <section class="content">
+                <div class="video">
+                    <div id="webcam-container"></div>
+                </div>
+                <div class="info">
+                    <h2 id="label"></h2>
+                    <div id="anime-info"></div>
+                </div>
+            </section>
+			
+		</main>        
+        
+
+        <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+        <script src="sketch.js"></script>
+    </body>
+</html>
